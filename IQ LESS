@@ -1,0 +1,127 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Iqless — Meme Token</title>
+  <meta name="description" content="Iqless — a fun meme token for the moon. Buy on Moonshot." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#ffcc00;--muted:#9aa7bd;--glass: rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,'Helvetica Neue',Arial,sans-serif;background:linear-gradient(180deg,#071022 0%,#071a2a 100%);color:#e6eef8;-webkit-font-smoothing:antialiased}
+    .container{max-width:980px;margin:40px auto;padding:24px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:16px;padding:28px;box-shadow:0 6px 30px rgba(2,6,23,0.6)}
+    header{display:flex;align-items:center;gap:16px}
+    .logo{width:64px;height:64px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:30px;background:linear-gradient(135deg,#1f2937,#0b1220);box-shadow:inset 0 -6px 20px rgba(0,0,0,0.6)}
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin-top:8px}
+    .hero{display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:22px}
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--glass);color:var(--accent);font-weight:600}
+    .buybox{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.05));border-radius:12px;padding:18px}
+    .price{font-size:22px;font-weight:700}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:#071022;font-weight:700;text-decoration:none}
+    .muted{color:var(--muted)}
+    section{margin-top:20px}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .feature{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px}
+    footer{margin-top:18px;color:var(--muted);font-size:13px}
+    pre{background:#06111b;padding:12px;border-radius:8px;overflow:auto}
+    @media (max-width:880px){.hero{grid-template-columns:1fr}.grid3{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <header>
+        <div class="logo" aria-hidden>🚀</div>
+        <div>
+          <h1>Iqless <span class="muted">(IQ-less)</span></h1>
+          <div class="badge">Meme Token • On Moonshot</div>
+          <p class="lead">A playful meme token built to bring laughs and moon shots. Join the community, check tokenomics, and buy on Moonshot.</p>
+        </div>
+      </header><div class="hero">
+    <div>
+      <section>
+        <h2>About Iqless</h2>
+        <p class="muted">Iqless is a fun, community-driven meme token that doesn't take itself too seriously — but aims for the moon. Use this page to share the link, show token details, and make your project look legit.</p>
+      </section>
+
+      <section>
+        <h3>Key Features</h3>
+        <div class="grid3">
+          <div class="feature"><strong>Community</strong><div class="muted">Active and silly holders</div></div>
+          <div class="feature"><strong>Low Supply</strong><div class="muted">Designed for memetic scarcity</div></div>
+          <div class="feature"><strong>Deflationary</strong><div class="muted">(Optional) burn mechanics</div></div>
+        </div>
+      </section>
+
+      <section>
+        <h3>Tokenomics</h3>
+        <p class="muted">Total Supply: <strong>1,000,000,000 IQL</strong> (example) • Tax: 2% buy / 2% sell (example)</p>
+        <p class="muted">Contract: <code id="contract">YOUR_CONTRACT_ADDRESS_HERE</code></p>
+        <button class="btn" onclick="copyContract()">Copy Contract</button>
+      </section>
+
+      <section>
+        <h3>Roadmap (Short)</h3>
+        <ul class="muted">
+          <li>Phase 1 — Launch & Community</li>
+          <li>Phase 2 — Listings & Partnerships</li>
+          <li>Phase 3 — Meme drops & merch</li>
+        </ul>
+      </section>
+
+    </div>
+
+    <aside class="buybox">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div>
+          <div class="muted">Price</div>
+          <div class="price">— IQL / BNB</div>
+        </div>
+        <div style="text-align:right">
+          <div class="muted">Holders</div>
+          <div><strong>1,234</strong></div>
+        </div>
+      </div>
+
+      <div style="margin-top:18px;display:flex;gap:8px;flex-direction:column">
+        <!-- Replace the href below with your Moonshot buy link -->
+        <a id="buyLink" class="btn" href="YOUR_MOONSHOT_LINK_HERE" target="_blank" rel="noopener">Buy on Moonshot</a>
+        <a class="muted" href="#" onclick="shareLink(event)">Share this page</a>
+        <a class="muted" href="#contact">Contact / Socials</a>
+      </div>
+    </aside>
+  </div>
+
+  <section>
+    <h3>How to use this page</h3>
+    <ol class="muted">
+      <li>Replace <code>YOUR_MOONSHOT_LINK_HERE</code> with your Moonshot buy link.</li>
+      <li>Replace <code>YOUR_CONTRACT_ADDRESS_HERE</code> with your token contract so people can verify it.</li>
+      <li>Update tokenomics values above to match your real numbers.</li>
+    </ol>
+  </section>
+
+  <section id="contact">
+    <h3>Socials & Contact</h3>
+    <p class="muted">Twitter: <a class="muted" href="https://twitter.com/" target="_blank">@yourhandle</a> • Telegram: <span class="muted">t.me/yourgroup</span></p>
+  </section>
+
+  <footer>
+    <div class="muted">Made quickly for promotional purposes. Replace placeholders and host on GitHub Pages, Netlify, or any static host.</div>
+  </footer>
+</div>
+
+  </div>  <script>
+    function copyContract(){
+      const txt = document.getElementById('contract').textContent;
+      navigator.clipboard?.writeText(txt).then(()=>{alert('Contract copied to clipboard')},()=>{prompt('Copy contract', txt)})
+    }
+    function shareLink(e){e.preventDefault();
+      const url = location.href; try{navigator.share?navigator.share({title:'Iqless Token',text:'Check out Iqless',url}):copyToClipboard(url)}catch(e){copyToClipboard(url)}
+    }
+    function copyToClipboard(t){navigator.clipboard?.writeText(t).then(()=>alert('Link copied to clipboard'),()=>prompt('Copy link',t))}
+  </script></body>
+</html>
